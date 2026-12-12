@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rock & Mineral ID Trainer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Rock &amp; Mineral ID</h1>
+    <span class="sub">2027 Science Olympiad list</span>
+  </div>
+  <div class="stats" id="stats" aria-live="polite"></div>
+  <nav class="nav">
+    <button class="ghost" id="btnProgress">Progress</button>
+    <button class="ghost" id="btnSettings">Settings</button>
+    <button class="ghost" id="btnHow" aria-label="How it works">?</button>
+  </nav>
+</header>
+
+<main class="stage">
+  <section class="photo-wrap">
+    <div class="badge" id="badge"></div>
+    <img id="photo" alt="Specimen to identify" draggable="false">
+    <div class="photo-count" id="photoCount"></div>
+    <button class="zoom" id="btnZoom" title="View full size" aria-label="View full size">⤢</button>
+  </section>
+
+  <section class="panel" id="askPanel">
+    <form id="answerForm" autocomplete="off">
+      <input id="answer" type="text" placeholder="Name this specimen…" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Your answer">
+      <button type="submit" class="primary">Check</button>
+    </form>
+    <div class="partial" id="partialMsg" hidden></div>
+    <div class="tools">
+      <button id="btnHint" title="Alt+H">💡 Hint <span class="kbd">Alt+H</span></button>
+      <button id="btnNewPhoto" title="Alt+P">🔄 New photo <span class="kbd">Alt+P</span></button>
+      <button id="btnGiveUp" title="Alt+D">🤷 Don't know <span class="kbd">Alt+D</span></button>
+    </div>
+    <ol class="hints" id="hints"></ol>
+  </section>
+
+  <section class="panel result" id="resultPanel" hidden>
+    <div class="verdict" id="verdict"></div>
+    <h2 class="answer-name" id="answerName"></h2>
+    <div class="answer-class" id="answerClass"></div>
+    <ul class="props" id="answerProps"></ul>
+    <div class="compare" id="compare" hidden></div>
+    <div class="more-photos" id="morePhotos"></div>
+    <div class="credit" id="credit"></div>
+    <div class="result-actions">
+      <button class="primary" id="btnNext">Next <span class="kbd">Enter</span></button>
+      <button class="ghost small" id="btnOverride" hidden>I was actually right</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlgProgress" class="dlg wide">
+  <div class="dlg-head"><h2>Progress</h2><button class="ghost close" data-close>✕</button></div>
+  <div class="legend">
+    <span><i class="m-new"></i>New</span><span><i class="m-learning"></i>Learning</span>
+    <span><i class="m-known"></i>Learned</span><span><i class="m-mastered"></i>Mastered (7+ day gap)</span>
+  </div>
+  <div id="progressBody"></div>
+</dialog>
+
+<dialog id="dlgSettings" class="dlg">
+  <div class="dlg-head"><h2>Settings</h2><button class="ghost close" data-close>✕</button></div>
+  <label class="row"><input type="checkbox" id="optStar"> Include State/Nationals-only specimens (*)</label>
+  <label class="row"><input type="checkbox" id="optMinerals"> Minerals</label>
+  <label class="row"><input type="checkbox" id="optRocks"> Rocks</label>
+  <p class="muted" id="poolInfo"></p>
+  <hr>
+  <button class="danger" id="btnReset">Reset all progress</button>
+</dialog>
+
+<dialog id="dlgHow" class="dlg">
+  <div class="dlg-head"><h2>How it works</h2><button class="ghost close" data-close>✕</button></div>
+  <p>Type the most specific name on the list (e.g. <b>Selenite</b>, not Gypsum). Small typos are fine.
+  A general name like "Gypsum" or "Coal" gets one more try at the exact name, but still counts as a miss.</p>
+  <p>Specimens are scheduled with the study methods that have the strongest research behind them:</p>
+  <ul>
+    <li><b>Retrieval practice:</b> naming it from memory before seeing the answer builds recall far better than re-reading.</li>
+    <li><b>Successive relearning:</b> a new or missed specimen comes back a few cards later, then later again, until you get it 3 times in a row.</li>
+    <li><b>Spacing:</b> learned specimens return after 1 day, then at growing gaps (about 2.5× each time). Miss one and its gap shrinks again.</li>
+    <li><b>Interleaving:</b> everything is shuffled together so you learn to tell look-alikes apart.</li>
+    <li><b>Varied examples:</b> each time a specimen comes back it uses a different photo, so you learn the mineral, not the picture.</li>
+  </ul>
+  <p>Hints and retries still count as right, but the specimen comes back sooner. When nothing is due, you get extra practice weighted toward your weakest specimens.</p>
+  <p class="muted">Progress is saved in this browser. Photos come from Wikimedia Commons under free licenses; see <a href="credits.html" target="_blank">photo credits</a>.</p>
+</dialog>
+
+<dialog id="dlgZoom" class="dlg zoomdlg">
+  <button class="ghost close" data-close>✕</button>
+  <img id="zoomImg" alt="Full-size specimen photo">
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/grade.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+tools/cache/
+tools/sheets/
+tools/*.log
+tools/recrawl.txt
+__pycache__/
+.claude/
+Instructions.txt
+Rocks list.pdf
