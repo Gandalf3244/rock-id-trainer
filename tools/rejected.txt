@@ -220,3 +220,21 @@ slate	File:Muzeum Złota w Złotoryi łupki grafitowe ilasto-krzemionkowe Vapenn
 slate	File:Oktavites spiralis.jpg
 slate	File:Łupek zieleńcowy (Pomocne).jpg
 tuffbreccia	File:Oligocene Tuff containing Xenoliths - from New Zealand - Smithsonian Rock Sample 109647-23.jpg
+spodumene	File:Spodumene - USGS Mineral Specimens 1028.jpg
+sphalerite	File:Ruby blende (GeoDIL number - 1087).jpg
+magnesite	File:Estonian Museum of Natural History Specimen No 202123 photo (g27 g27-455 1 jpg).jpg
+goethite	File:Limonite.jpg
+bornite	File:Bornite (Mexique) 4.jpg
+tremolite	File:Tremolite schist (Precambrian; St. Lawrence County, New York State, USA) (41513935364).jpg
+talc	File:Estonian Museum of Natural History Specimen No 191633 photo (g28 g28-355 1 jpg).jpg
+serpentinite	File:Chromitic serpentinite Styria Province, Austria.jpg
+silver	File:Silver-20863.jpg
+jasper	File:"Succor Creek Jasper" (Succor Creek Canyon area, Oregon, USA) 3.jpg
+biotite	File:Moscow State University biotite series 2025-02 1739112743.tif
+agate	File:06Calcedon ruschberg hg.jpg
+rhodonite	File:Raw Rhodonite.jpg
+bornite	File:Bornite Mineral Macro Digon3.jpg
+beryl	File:Beryl 17.jpg
+tremolite	File:Tremolite schist (Upper Marble, Grenville Series, Mesoproterozoic, 1.15-1.30 Ga; Balmat, Adirondack Lowlands, New York State, USA) (16921690192).jpg
+agate	File:Iceblue-round hg.jpg
+jasper	File:"Succor Creek Jasper" (Succor Creek Canyon area, Oregon, USA) 2.jpg
