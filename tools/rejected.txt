@@ -331,3 +331,4 @@ sodalite	File:Sodalite Blue Granite (sodalite metasomatite) (Swartbooisdrif Soda
 sodalite	File:Sodalite Blue Granite (sodalite metasomatite) (Swartbooisdrif Sodalite Deposit, Proterozoic; quarry near Swartbooisdrif, Namibia) 3.jpg
 wollastonite	File:WollastoniteMonteSomma.jpg
 wollastonite	File:Wollastonnite with garnet and diopside (GeoDIL number - 1030).jpg
+gabbro	File:Olivine gabbro (Pigeon Point Sill, Mesoproterozoic, ~1.1 Ga; Pigeon Point, Minnesota, USA) (40770721514).jpg
