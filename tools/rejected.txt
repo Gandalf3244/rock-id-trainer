@@ -238,3 +238,96 @@ beryl	File:Beryl 17.jpg
 tremolite	File:Tremolite schist (Upper Marble, Grenville Series, Mesoproterozoic, 1.15-1.30 Ga; Balmat, Adirondack Lowlands, New York State, USA) (16921690192).jpg
 agate	File:Iceblue-round hg.jpg
 jasper	File:"Succor Creek Jasper" (Succor Creek Canyon area, Oregon, USA) 2.jpg
+travertine	File:Travertine 1.jpg
+travertine	File:Travertine 6.jpg
+andesite	File:Andesite volvic puy de dome.jpg
+basalt	File:Basalt & scoriaceous basalt (near Klamath Falls, Oregon, USA) - 52188881565.jpg
+basalt	File:Basalt Volcanic Bomb from Eldfell volcano on Heimaey in Iceland - Smithsonian Rock Sample NMNH-EO 045268.jpg
+diorite	File:Diorite saint quay cotes d armor.jpg
+gabbro	File:Lobato Gabbro.jpg
+granite	File:"Milford Pink Granite" (Milford Granite, Neoproterozoic, ~606 Ma; Milford area, Massachusetts, USA) 4 (48627261488).jpg
+obsidian	File:Burns Green Obsidian (Oregon, USA) 13.jpg
+obsidian	File:Gray obsidian 6.jpg
+pegmatite	File:Emeralds in pegmatitic granite (Crabtree Pegmatite, Devonian; Crabtree Mountain, Mitchell County, North Carolina, USA) (25144472748).jpg
+pegmatite	File:Lithia pegmatite with rubellite tourmaline in lepidolite mica matrix, Pala CA.jpg
+pegmatite	File:Pegmatite (54770440050).jpg
+pegmatite	File:Pegmatitic granite (Precambrian; Black Hills, South Dakota, USA) 3 (32139286722).jpg
+peridotite	File:Garnet peridotite (Almklovdalen Peridotite, Precambrian; near Åheim, Norway) 5.jpg
+rhyolite	File:Hot Creek Rhyolite Flow (Pleistocene, 288 or 333 ka; Hot Creek Gorge, Long Valley Caldera, California, USA) 36.jpg
+scoria	File:Altered scoria (Pacaya Volcano, Guatemala) 2.jpg
+scoria	File:Altered scoria (Pacaya Volcano, Guatemala) 3.jpg
+tuff	File:Lamproitic Volcanic Tuff from Arkansas.jpg
+tuff	File:Volcanic Ash from Montserrat 1 - Smithsonian Rock Sample NMNH-EO 045901.jpg
+tuff	File:Volcanic Ash from Montserrat 2 - Smithsonian Rock Sample NMNH-EO 045901.jpg
+tuffbreccia	File:2493 sunstone knoll.jpg
+tuffbreccia	File:Auriferous volcanic breccia (Little Annie Mine, Summitville Mining District, San Juan Mountains, Colorado, USA) 1 (16424612663).jpg
+bif	File:BIF ventifact,Windy Gap, Wyoming.jpg
+bauxite	File:Chertified pisolitic bauxite (Arkansas, USA).jpg
+breccia	File:Mudchip breccia in limestone (Boggs Limestone, Middle Pennsylvanian; ravine below Rt. 208, east of Dresden, Muskingum County, Ohio, USA) 3 (30622110373).jpg
+breccia	File:Mudchip breccia in limestone (Boggs Limestone, Middle Pennsylvanian; ravine below Rt. 208, east of Dresden, Muskingum County, Ohio, USA) 5 (31429612725).jpg
+breccia	File:Mudchip breccia in sandstone (Pottsville Group, Middle Pennsylvanian; ravine below Rt. 208, east of Dresden, Muskingum County, Ohio, USA) 1 (30595750153).jpg
+chert	File:Flint (Vanport Flint, Middle Pennsylvanian; Nethers Flint Quarries, Flint Ridge, Ohio, USA) 39 (32570169314).jpg
+chert	File:Flint (Vanport Flint, Middle Pennsylvanian; Nethers Flint Quarries, Flint Ridge, Ohio, USA) 46 (33296060991).jpg
+chert	File:Quartz crystal-lined cavity in flint (Vanport Flint, Middle Pennsylvanian; Nethers Flint Quarries, Flint Ridge, Ohio, USA) 2 (31208370866).jpg
+conglomerate	File:Edgewise conglomerate 1.jpg
+conglomerate	File:Edgewise conglomerate 2.jpg
+conglomerate	File:Sample of jasper conglomerate or "St. Joseph Island puddingstone".JPG
+dolostone	File:Dolostone (Rockford Limestone, Lower Mississippian; Burkesville West Rt. 90 roadcut, Kentucky, USA) 5 (45898556084).jpg
+dolostone	File:Fossiliferous dolostone (Rockford Limestone, Lower Mississippian; Burkesville West Rt. 90 roadcut, Kentucky, USA) 10 (46622763091).jpg
+dolostone	File:Oncolitic dolostone with galena (Bonneterre Dolomite, Upper Cambrian; St. Joseph's Lead Mine, Flat Rock, Missouri, USA) 4 (26547155377).jpg
+bituminous	File:Bituminous coal (Upper Freeport Coal, Middle Pennsylvanian; Diamond Coal Mine, Linton, Ohio, USA) 6.jpg
+chalk	File:Chalk (Smoky Hill Chalk Member, Niobrara Formation, Upper Cretaceous; Castle Rock, south of Quinter, Kansas, USA) 37 (39144279382).jpg
+chalk	File:Chalk (Smoky Hill Chalk Member, Niobrara Formation, Upper Cretaceous; Castle Rock, south of Quinter, Kansas, USA) 80 (39176268152).jpg
+coquina	File:Close-up shot of coquina.jpg
+coquina	File:Muschelschill (coquina) 2.jpg
+coquina	File:Muschelschill (coquina).jpg
+fossillimestone	File:Fossiliferous limestone (Hinton or Bluefield Formation, Upper Mississippian; Rt. 460 roadcut between Oakvale & Kellysville, West Virginia, USA) 4 (30552921362).jpg
+ooliticlimestone	File:Muzeum Wolińskiego Parku Narodowego wapień oolityczny jura 2016-09-02 p.jpg
+ooliticlimestone	File:Oolitic limestone (GeoDIL number - 297).jpg
+arkose	File:Arkose (GeoDIL number - 473).jpg
+arkose	File:StadtmuseumBerlin GeologischeSammlung SM-2012-1592.jpg
+greywacke	File:Droba at Geopark Rájec in Rájec-Jestřebí, Blansko District.jpg
+greywacke	File:Geological public collection - Alpines Museum - Grauwacke.JPG
+greywacke	File:Hartgestein Grauwacke 2465.jpg
+amphibolite	File:Big garnet amphibolite (Precambrian; Warrensburg, Adirondack Mountains, New York State, USA) 50.jpg
+amphibolite	File:Big garnet amphibolite (Precambrian; Warrensburg, Adirondack Mountains, New York State, USA) 59.jpg
+gneiss	File:L-tectonite 22.jpg
+marble	File:Graphitic marble (49149538298).jpg
+micaschist	File:Micaschist5.jpg
+serpentinite	File:Serpentinite (New Idria Serpentinite, Middle Miocene, ~14 Ma; Green Fire Mine, California, USA) 2.jpg
+serpentinite	File:Serpentinite (New Idria Serpentinite, Middle Miocene, ~14 Ma; Green Fire Mine, California, USA) 4.jpg
+serpentinite	File:Serpentinite (Tillotson-Haystack Slice; near Hazens Notch, Orleans County, Vermont, USA) 2.jpg
+slate	File:Ardoise trelazé maine et loire.jpg
+slate	File:Slate Macro 1.JPG
+gold	File:Gold-crystals.jpg
+aragonite	File:Aragonite var Nicholsonite NHMLA 2.png
+aragonite	File:Aragonite var nicholsonite NHMLA.png
+hematite	File:Hematite streak color.JPG
+hematite	File:Hematite-turgite 2.jpg
+graphite	File:Grafito.jpg
+rutile	File:Muséum de Nantes - 041 - Rutile dans quartz.jpg
+rutile	File:Quartz a rutile.jpg
+rutile	File:Rutile (20241027).jpg
+alabaster	File:75)Roche El-Kantara (Algérie).jpg
+malachite	File:Malachite Macro 43.jpg
+malachite	File:Malachite Macro 48.JPG
+turquoise	File:Maykop turquoise.jpg
+pyromorphite	File:Pyromorphite-4zpy34a.jpg
+apophyllite	File:Apophyllite-Calcite-24343.jpg
+willemite	File:Willemite-Adamite-174225.jpg
+rhodonite	File:Rhodonite.jpg
+olivine	File:Estonian Museum of Natural History Specimen No 175981 photo (g286 g286-108 1 jpg).jpg
+olivine	File:Olivin-mt-erebus hg.jpg
+olivine	File:Olivine de Langeac (France).jpg
+aventurine	File:Estonian Museum of Natural History Specimen No 178275 photo (g28 g28-91-1 1 jpg).jpg
+citrine	File:Quartz-236598.jpg
+citrine	File:Quartz-249085.jpg
+jasper	File:Jasper - SiO2 (25837186810).jpg
+jasper	File:Jaspis a laumontit - Sklene Teplice.jpg
+milkyquartz	File:Milky quartz - SiO2 (26110017765).jpg
+rockcrystal	File:IMGP2020356 (50579684433).jpg
+rockcrystal	File:Wiehe, Modellbahnanlage, Quarz aus Madagaskar.jpg
+sodalite	File:Sodalite Blue Granite (sodalite metasomatite) (Swartbooisdrif Sodalite Deposit, Proterozoic; quarry near Swartbooisdrif, Namibia) 1.jpg
+sodalite	File:Sodalite Blue Granite (sodalite metasomatite) (Swartbooisdrif Sodalite Deposit, Proterozoic; quarry near Swartbooisdrif, Namibia) 3.jpg
+wollastonite	File:WollastoniteMonteSomma.jpg
+wollastonite	File:Wollastonnite with garnet and diopside (GeoDIL number - 1030).jpg

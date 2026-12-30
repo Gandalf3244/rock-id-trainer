@@ -65,8 +65,9 @@ def api(params):
                 continue
             r.raise_for_status()
             d = r.json()
-            if d.get("error", {}).get("code") == "maxlag":
-                time.sleep(5); continue
+            if d.get("error"):  # maxlag, "search is too busy": wait and retry, never treat as "no results"
+                print("  waiting:", d["error"].get("code"), flush=True)
+                time.sleep(5 + 3 * attempt); continue
             return d
         except (requests.RequestException, ValueError):
             time.sleep(3 * (attempt + 1))
